@@ -250,8 +250,8 @@ paraMed3_BLS <- c(
                    "X1M1", "X1Mr", "X1M2", "XrMr", "XrM2", "X2M2",
                    "M1Y1", "M1Yr", "M1Y2", "MrYr", "MrY2", "M2Y2")),
   "muetaM1", "muetaMr", "muetaM2", "muetaY1", "muetaYr", "muetaY2", 
-  paste0("mediator", c("111", "11r", "112", "1rr", "1r2", "122", "rr2", 
-                       "r22", "rrr", "222")), paste0("total", c("11", "1r", "12", "rr", "r2", "22")),
+  paste0("mediator", c("111", "11r", "112", "1rr", "1r2", "122", "rrr", 
+                       "rr2", "r22", "222")), paste0("total", c("11", "1r", "12", "rr", "r2", "22")),
   "residualsX", "residualsM", "residualsY", 
   "residualsMX", "residualsYX", "residualsYM"
 )
