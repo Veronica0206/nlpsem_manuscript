@@ -7,7 +7,6 @@ date: \today
 
 ```{r}
 library(nlpsem)
-devtools::load_all("../../Package/nlpsem")
 ```
 
 

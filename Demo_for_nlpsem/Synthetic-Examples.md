@@ -10,12 +10,6 @@ library(nlpsem)
 
     ## OpenMx may run faster if it is compiled to take advantage of multiple cores.
 
-``` r
-devtools::load_all("../../Package/nlpsem")
-```
-
-    ## ℹ Loading nlpsem
-
 # Example data
 
 ``` r
